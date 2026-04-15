@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifePulse - 隐私政策</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: #fafafa;
+        }
+        h1 { font-size: 28px; margin-bottom: 8px; }
+        h2 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; color: #111; }
+        p, li { font-size: 16px; color: #444; margin-bottom: 8px; }
+        ul { padding-left: 20px; margin-bottom: 16px; }
+        .date { font-size: 14px; color: #888; margin-bottom: 32px; }
+        .highlight { background: #e8f5e9; padding: 16px; border-radius: 8px; margin: 16px 0; }
+        .highlight p { color: #2e7d32; margin: 0; }
+    </style>
+</head>
+<body>
+
+<h1>LifePulse 隐私政策</h1>
+<p class="date">生效日期：2026 年 4 月 15 日</p>
+
+<div class="highlight">
+    <p><strong>核心原则：你的数据只属于你。</strong>LifePulse 没有后端服务器，所有健康数据仅存储在你的 iPhone 上。</p>
+</div>
+
+<h2>1. 我们收集什么数据</h2>
+<p>LifePulse 在你授权后访问以下数据：</p>
+<ul>
+    <li><strong>HealthKit 数据</strong>：步数、运动分钟数、心率、睡眠时长（仅读取，不写入）</li>
+    <li><strong>饮食照片</strong>：你主动拍摄的餐食照片，用于 AI 识别食物和估算热量</li>
+    <li><strong>对话内容</strong>：你与 AI 教练的对话文本</li>
+    <li><strong>手动输入</strong>：精力评分、心情、屏幕时间等你主动输入的信息</li>
+    <li><strong>语音输入</strong>：使用语音功能时，语音数据通过 Apple 的 Speech 框架在设备端处理</li>
+</ul>
+
+<h2>2. 数据存储位置</h2>
+<ul>
+    <li>所有数据使用 Apple SwiftData 加密存储在你的 iPhone 本地</li>
+    <li>LifePulse <strong>没有后端服务器</strong>，不会将你的数据上传到我们的服务器</li>
+    <li>数据可通过 iCloud 备份（遵循 Apple 的 iCloud 加密策略）</li>
+</ul>
+
+<h2>3. 数据传输</h2>
+<p>以下情况下，部分数据会被发送到第三方 AI 服务（火山引擎/豆包大模型）：</p>
+<ul>
+    <li><strong>数值摘要</strong>：运动分钟数、步数、睡眠时长等汇总数字（非原始健康数据）</li>
+    <li><strong>饮食照片</strong>：仅在你拍照识别时发送，AI 服务不存储照片</li>
+    <li><strong>对话文本</strong>：你发送的消息和 AI 的回复</li>
+</ul>
+<p>我们不会发送你的姓名、Apple ID、设备标识符或任何可直接识别身份的信息。</p>
+
+<h2>4. 第三方服务</h2>
+<ul>
+    <li><strong>火山引擎（豆包大模型）</strong>：提供 AI 对话和图片识别能力。其隐私政策请参阅火山引擎官方文档。</li>
+    <li><strong>Apple HealthKit</strong>：仅读取健康数据，遵循 Apple HealthKit 开发者指南。</li>
+    <li><strong>Apple StoreKit</strong>：处理订阅购买，遵循 Apple 的支付隐私政策。</li>
+</ul>
+
+<h2>5. 我们不做什么</h2>
+<ul>
+    <li>不收集或出售个人信息</li>
+    <li>不使用广告追踪或第三方分析 SDK</li>
+    <li>不要求创建账号</li>
+    <li>不存储密码或支付信息（由 Apple 处理）</li>
+    <li>不与任何第三方共享可识别身份的用户数据</li>
+</ul>
+
+<h2>6. 你的权利</h2>
+<ul>
+    <li><strong>删除数据</strong>：卸载 App 即完全删除所有本地数据</li>
+    <li><strong>撤销权限</strong>：随时在 iOS 设置中撤销 HealthKit、相机、麦克风权限</li>
+    <li><strong>数据可移植</strong>：你的健康数据始终在 Apple Health 中，不依赖 LifePulse</li>
+</ul>
+
+<h2>7. 儿童隐私</h2>
+<p>LifePulse 不面向 13 岁以下儿童，不会故意收集儿童的个人信息。</p>
+
+<h2>8. 隐私政策更新</h2>
+<p>如有重大变更，我们会在 App 内通知用户。你可以随时在此页面查看最新版本。</p>
+
+<h2>9. 联系我们</h2>
+<p>如有隐私相关问题，请通过 App Store 页面上的开发者联系方式与我们取得联系。</p>
+
+</body>
+</html>
